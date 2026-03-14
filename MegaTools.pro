@@ -5,18 +5,39 @@
 #-------------------------------------------------
 QT += core gui widgets
 
-GREATER_QT_MAJOR_VERSION = 5
-
 CONFIG += c++17
 
 TARGET = MegaTools
 VERSION = 1.1.0
 
+# Inject version as a compile-time macro (single source of truth)
+DEFINES += APP_VERSION=\\\"$$VERSION\\\"
 
-# Project sources, headers, and UI
-SOURCES += main.cpp mainwindow.cpp
-HEADERS += mainwindow.h
-FORMS += mainwindow.ui
+# Project sources, headers
+SOURCES += \
+    main.cpp \
+    mainwindow.cpp \
+    tools/textconvertertool.cpp \
+    tools/hashingtool.cpp \
+    tools/numberbasetool.cpp \
+    tools/timestamptool.cpp \
+    tools/jsontool.cpp \
+    tools/colorconvertertool.cpp \
+    tools/regextool.cpp \
+    tools/uuidtool.cpp \
+    tools/loremipsumtool.cpp
+
+HEADERS += \
+    mainwindow.h \
+    tools/textconvertertool.h \
+    tools/hashingtool.h \
+    tools/numberbasetool.h \
+    tools/timestamptool.h \
+    tools/jsontool.h \
+    tools/colorconvertertool.h \
+    tools/regextool.h \
+    tools/uuidtool.h \
+    tools/loremipsumtool.h
 
 # Resources
 RESOURCES += resources.qrc

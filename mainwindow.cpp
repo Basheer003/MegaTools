@@ -23,7 +23,7 @@ MainWindow::MainWindow(QWidget *parent)
     setWindowTitle(QString("MegaTools Developer Utilities v%1").arg(APP_VERSION));
     setWindowIcon(QIcon(":/appicon.ico"));
     statusBar()->showMessage(QString("Version: %1").arg(APP_VERSION));
-    resize(900, 650);
+    resize(950, 650);
 
     // --- Menu Bar ---
     auto *themeMenu = menuBar()->addMenu("Theme");
